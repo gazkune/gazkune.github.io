@@ -6,7 +6,7 @@ description: Recent professional and academic activities.
 permalink: /news/
 ---
 ## 2026
-- Our collaboration paper "Decomposed Spatial Reasoning with Diagrams" with University of Leeds has been accepted at AAAI 2027 GSR-VLM Workshop! we will upload the preprint soon!
+- Our collaboration paper "Decomposed Spatial Reasoning with Diagrams" with University of Leeds has been accepted at AAAI 2027 GSR-VLM Workshop! We will upload the preprint soon!
 - New preprint with my PhD researcher Jon Irureta and colleagues from Unversity of Cambridge: [DPMA: Learning to Compress Mixture-of-Experts Models](https://arxiv.org/abs/2611.27759). 
 - Two papers presented at LREC 2026!
 - We hosted the first annual meeting of the Geo-R2LLM project.
