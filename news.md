@@ -6,7 +6,7 @@ description: Recent professional and academic activities.
 permalink: /news/
 ---
 ## 2026
-- New preprint with my PhD researcher Jon Irureta and colleagues from Unversity of Cambridge: [DPMA: Learning to Compress Mixture-of-Experts Models] (https://arxiv.org/abs/2611.27759). 
+- New preprint with my PhD researcher Jon Irureta and colleagues from Unversity of Cambridge: [DPMA: Learning to Compress Mixture-of-Experts Models](https://arxiv.org/abs/2611.27759). 
 - Two papers presented at LREC 2026!
 - We hosted the first annual meeting of the Geo-R2LLM project.
 - Project "Multimodal LLMs for Low-Resource Languages" has been granted by the EuroHPC AI Factory initiative.
