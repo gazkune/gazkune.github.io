@@ -7,7 +7,8 @@ permalink: /news/
 ---
 ## 2026
 - Our collaboration paper "Decomposed Spatial Reasoning with Diagrams" with University of Leeds has been accepted at AAAI 2027 GSR-VLM Workshop! We will upload the preprint soon!
-- New preprint with my PhD researcher Jon Irureta and colleagues from Unversity of Cambridge: [DPMA: Learning to Compress Mixture-of-Experts Models](https://arxiv.org/abs/2611.27759). 
+- New preprint with my PhD researcher Jon Irureta and colleagues from Unversity of Cambridge: [DPMA: Learning to Compress Mixture-of-Experts Models](https://arxiv.org/abs/2611.27759).
+- The paper developed with my PhD researcher Imanol Miranda [Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference](https://arxiv.org/abs/2604.11496) has been accepted at WACV 2027!
 - Two papers presented at LREC 2026!
 - We hosted the first annual meeting of the Geo-R2LLM project.
 - Project "Multimodal LLMs for Low-Resource Languages" has been granted by the EuroHPC AI Factory initiative.
